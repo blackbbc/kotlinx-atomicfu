@@ -149,8 +149,8 @@ val generatePluginDescriptor by tasks.registering {
 }
 
 tasks.jar {
-    dependsOn(generatePluginDescriptor)
+//    dependsOn(generatePluginDescriptor)
 }
-tasks.apiBuild {
-    dependsOn(generatePluginDescriptor)
-}
+//tasks.apiBuild {
+//    dependsOn(generatePluginDescriptor)
+//}

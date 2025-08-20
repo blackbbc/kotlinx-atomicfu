@@ -2,6 +2,24 @@ rootProject.name = "kotlinx-atomicfu"
 
 pluginManagement {
     includeBuild("build-settings-logic")
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+        maven("https://mirrors.tencent.com/nexus/repository/maven-tencent")
+        maven("https://mirrors.tencent.com/nexus/repository/maven-public")
+        mavenLocal()
+    }
+}
+
+dependencyResolutionManagement {
+
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+        maven("https://mirrors.tencent.com/nexus/repository/maven-tencent")
+        maven("https://mirrors.tencent.com/nexus/repository/maven-public")
+        mavenLocal()
+    }
 }
 
 plugins {

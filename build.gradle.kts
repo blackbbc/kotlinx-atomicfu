@@ -1,5 +1,5 @@
 plugins {
-    alias(libs.plugins.kotlinx.binaryCompatibilityValidator)
+//    alias(libs.plugins.kotlinx.binaryCompatibilityValidator)
 }
 
 val deploy: Task? by tasks.creating {

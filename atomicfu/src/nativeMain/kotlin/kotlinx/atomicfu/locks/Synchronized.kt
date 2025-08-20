@@ -4,6 +4,13 @@ import platform.posix.*
 import kotlinx.atomicfu.locks.SynchronizedObject.Status.*
 import kotlinx.cinterop.UnsafeNumber
 import kotlin.concurrent.AtomicReference
+import kotlin.native.concurrent.ObsoleteWorkersApi
+import kotlin.native.concurrent.Worker
+
+typealias pthread_t = ULong
+
+@OptIn(ExperimentalStdlibApi::class, ObsoleteWorkersApi::class)
+private fun pthread_self() = Worker.current.platformThreadId
 
 @OptIn(UnsafeNumber::class) // required for KT-60572
 public actual open class SynchronizedObject {

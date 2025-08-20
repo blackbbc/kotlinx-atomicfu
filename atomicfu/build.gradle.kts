@@ -124,6 +124,8 @@ kotlin {
     mingwX64()
     watchosDeviceArm64()
 
+    ohosArm64()
+
     @Suppress("DEPRECATION") //https://github.com/Kotlin/kotlinx-atomicfu/issues/207
     linuxArm32Hfp()
 
@@ -133,6 +135,7 @@ kotlin {
             group("nativeUnixLike") {
                 withLinux()
                 withApple()
+                withOhosArm64()
             }
         }
         group("androidNative32Bit") {
