@@ -5,14 +5,14 @@
 /*
  *  This is a hack to avoid creating unsupported native source sets when importing project into IDEA
  */
-project.ext.ideaActive = System.getProperty('idea.active') == 'true'
+project.ext.ideaActive = false
 
 kotlin {
     targets {
         def manager = project.ext.hostManager
-        def linuxEnabled = manager.isEnabled(presets.linuxX64.konanTarget)
-        def macosEnabled = manager.isEnabled(presets.macosX64.konanTarget)
-        def winEnabled = manager.isEnabled(presets.mingwX64.konanTarget)
+        def linuxEnabled = false
+        def macosEnabled = false
+        def winEnabled = false
 
         project.ext.isLinuxHost = linuxEnabled
         project.ext.isMacosHost = macosEnabled

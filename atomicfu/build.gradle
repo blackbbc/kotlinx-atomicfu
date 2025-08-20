@@ -137,6 +137,7 @@ if (rootProject.ext.native_targets_enabled) {
                 addTarget(presets.macosArm64)
                 addTarget(presets.iosSimulatorArm64)
                 addTarget(presets.iosX64)
+                addTarget(presets.ohosArm64)
 
                 // Tier #2
                 addTarget(presets.linuxArm64)

@@ -9,6 +9,11 @@ import kotlin.concurrent.AtomicNativePtr
 import kotlin.concurrent.AtomicReference
 import kotlin.native.concurrent.*
 
+typealias pthread_t = ULong
+
+@OptIn(ExperimentalStdlibApi::class, ObsoleteWorkersApi::class)
+private fun pthread_self() = Worker.current.platformThreadId
+
 public actual open class SynchronizedObject {
 
     protected val lock = AtomicReference(LockState(UNLOCKED, 0, 0))
